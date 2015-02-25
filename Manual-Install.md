@@ -160,6 +160,8 @@ Install the Bono and Restund packages with:
 
 ### Sprout
 
+Set up the Chronos configuration file, following [these instructions](https://github.com/Metaswitch/chronos/blob/dev/doc/configuration.md)
+
 Install the Sprout package with:
 
     sudo DEBIAN_FRONTEND=noninteractive apt-get install sprout --yes
@@ -184,6 +186,8 @@ Install the Homestead and Cassandra packages with:
     sudo DEBIAN_FRONTEND=noninteractive apt-get install homestead homestead-prov --yes
 
 ### Ralf
+
+Set up the Chronos configuration file, following [these instructions](https://github.com/Metaswitch/chronos/blob/dev/doc/configuration.md)
 
 Install the Ralf package with:
 
