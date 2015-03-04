@@ -1,3 +1,5 @@
+# SNMP Alarms
+
 Clearwater nodes report errors over the SNMP interface when they are in an abnormal
 state, and clear them when they return to normal. They only report errors relating to
 that node - not errors relating to the whole deployment, which is the role of an external
