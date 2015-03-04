@@ -29,7 +29,7 @@ simply run `sudo clearwater-upgrade` on each node.
 If you installed your deployment with [chef](Creating a deployment with Chef):
 
 * Follow the instructions to [update the Chef server](https://github.com/Metaswitch/chef#updating-the-chef-server)
-* Run `sudo chef-client` followed by 'sudo clearwater-upgrade' on each node.
+* Run `sudo chef-client` followed by `sudo clearwater-upgrade` on each node.
 
 ## Seamless Upgrade
 
@@ -64,4 +64,4 @@ run `sudo clearwater-upgrade` on each node in the order described above.
 If you installed your deployment with [chef](Creating a deployment with Chef):
 
 * Follow the instructions to [update the Chef server](https://github.com/Metaswitch/chef#updating-the-chef-server)
-* Run `sudo chef-client` followed by 'sudo clearwater-upgrade' on each node in the order described above.
+* Run `sudo chef-client` followed by `sudo clearwater-upgrade` on each node in the order described above.
