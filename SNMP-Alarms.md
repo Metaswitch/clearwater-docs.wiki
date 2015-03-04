@@ -11,7 +11,7 @@ Error indications come in two forms:
     ITU Alarm MIB from [RFC 3877](http://tools.ietf.org/html/3877) and sends an SNMP
     notification to a configured external SNMP manager.
 
-*   For errors based on a threshold set on a statistic (such as latency targets or
+*   For errors based on a threshold set on a [statistic](Clearwater_SNMP_Statistics) (such as latency targets or
     number of failed connections), the Clearwater node exposes that statistic over
     SNMP. A downstream statistics aggregator from the Management and
     Orchestration (MANO) layer monitors these statistics, compares them to its
