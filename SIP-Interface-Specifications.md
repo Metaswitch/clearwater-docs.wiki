@@ -286,7 +286,7 @@ The following RFCs are already supported by Clearwater.  Note that a number of t
 *   Defines additional parameters in Tel URI for signalling related to number portability.
 *   Used in IMS in both Tel and SIP URIs for carrier subscription scenarios, and in IMS core for other number portability related scenarios.
 *   Optional according to [TS 24.229](http://www.3gpp.org/ftp/Specs/html-info/24229.htm).
-*   Not currently supported by Clearwater.
+*   The `rn` and `npdi` parameters are supported by Clearwater; Clearwater doesn't currently support the other parameters defined in this RFC.
 
 ## Relevant to Clearwater but not currently supported
 
