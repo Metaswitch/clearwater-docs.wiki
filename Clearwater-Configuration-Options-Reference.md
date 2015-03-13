@@ -3,7 +3,7 @@ This document describes all the Clearwater configuration options that can be set
 To change one of these settings:
 * Modify the configuration file
 * Run `sudo service clearwater-infrastructure restart` to regenerate any dependent configuration files
-* Restart the relevant Clearwater service (e.g. `sudo monit restart bono`)
+* Restart the relevant Clearwater service (e.g. run `sudo service bono stop` and allow monit to restart Bono)
 
 ## Core options
 
